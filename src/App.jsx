@@ -13,7 +13,7 @@ import Dashboard from './pages/public/Dashboard';
 import Locations from './pages/public/Locations';
 import Charts from './pages/public/Charts';
 import About from './pages/public/About';
-import Literature from './pages/public/Literature';
+
 
 // Admin Pages
 import AdminLogin from './pages/admin/AdminLogin';
@@ -54,7 +54,6 @@ function App() {
               <Route path="/locations" element={<Locations />} />
               <Route path="/charts" element={<Charts />} />
               <Route path="/about" element={<About />} />
-              <Route path="/literature" element={<Literature />} />
             </Route>
 
             {/* ── Admin Auth ───────────────────────────────────────── */}

@@ -14,7 +14,6 @@ const Navbar = () => {
     { to: '/dashboard', label: 'Dashboard' },
     { to: '/locations', label: 'Locations' },
     { to: '/charts', label: 'Charts' },
-    { to: '/literature', label: 'Literature' },
     { to: '/about', label: 'About' },
   ];
 
